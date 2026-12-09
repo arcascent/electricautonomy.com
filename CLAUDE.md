@@ -37,7 +37,12 @@ and how the owner wants to work, so any new chat can continue the work.
   - `index.html` – the one page: a carbon-texture two-column header (logo |
     intro), a two-column grid of program cards (photo, logo plate,
     headline, blurb, "Learn more"; owner's order: Expo, Clean Fleet Awards,
-    News, Webinars, Content, EV Fleets Pro, kWh Summit, EVIT), a "Talk to our team" band, and a footer
+    News, Webinars, Content, EV Fleets Pro, kWh Summit, EVIT, then a ninth
+    box in the bottom-left for the EV charging station Design Awards
+    (https://evcharging.electricautonomy.ca/; text logo "Design Awards"
+    because the competition has no logo; photo = first-prize night rendering
+    "More with Less" by James Silvester from that site). The bottom-right
+    spot is intentionally empty until the owner supplies a tenth box), a "Talk to our team" band, and a footer
     (copyright line plus Privacy Policy and Terms & Conditions links to
     electricautonomy.ca, as the owner asked). The footer year updates
     automatically via a one-line script; "2026" is written in as a fallback.
@@ -194,4 +199,6 @@ Update this section whenever something changes.
 - Link checks: evandchargingexpo.com and evfleets.pro block automated
   requests (Cloudflare bot protection), so a curl/headless check can show
   403 or fail even when the link is fine. Ask the owner to click those two.
-  (Owner confirmed both work on 2026-11-14.)
+  (Owner confirmed both work on 2026-11-14.) evcharging.electricautonomy.ca
+  is hosted on WP Engine, whose own Cloudflare can briefly block automated
+  checks too; the owner's Cloudflare account has no control over that.

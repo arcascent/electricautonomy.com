@@ -178,6 +178,8 @@ html { scroll-behavior: smooth; }
   color: #111214;
 }
 .wordmark-name svg { display: inline-block; vertical-align: baseline; height: 28px; width: 18px; margin-left: 8px; fill: #FFC20D; }
+.wordmark-name-long { font-size: 32px; } /* "Design Awards" is longer than the other text logos */
+.wordmark-sub span { white-space: nowrap; }
 .wordmark-sub { display: flex; align-items: center; gap: 8px; }
 .wordmark-sub span {
   font-family: Montserrat, sans-serif;
@@ -327,6 +329,8 @@ html { scroll-behavior: smooth; }
   .card-webinar-frame img { height: 170px; }
   .logo-plate { left: 24px; max-width: calc(100% - 48px); height: 92px; }
   .logo-plate img.kwh { height: 80px; }
+  .wordmark-name-long { font-size: 26px; }
+  .wordmark-name-long svg { height: 22px; width: 14px; margin-left: 6px; }
   .logo-plate.evit img { height: 68px; }
   .card-body { padding: 0 24px; }
   .card-body h2 { font-size: 24px; }
@@ -339,4 +343,10 @@ html { scroll-behavior: smooth; }
   .cta { padding: 32px 20px 56px; }
   .cta h2 { font-size: 28px; }
   .cta p { font-size: 16px; }
+}
+
+/* Very small phones (e.g. 320px wide): keep the "Design Awards" text logo inside its panel */
+@media (max-width: 360px) {
+  .wordmark-name-long { font-size: 21px; }
+  .wordmark-sub span { font-size: 9px; letter-spacing: 0.16em; }
 }
