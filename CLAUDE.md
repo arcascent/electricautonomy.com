@@ -39,8 +39,12 @@ and how the owner wants to work, so any new chat can continue the work.
     headline, blurb, "Learn more"; owner's order: Expo, Clean Fleet Awards,
     News, Webinars, Content, EV Fleets Pro, kWh Summit, EVIT, then a ninth
     box in the bottom-left for the EV charging station Design Awards
-    (https://evcharging.electricautonomy.ca/; text logo "Design Awards"
-    because the competition has no logo; photo = first-prize night rendering
+    (https://evcharging.electricautonomy.ca/; the competition has no logo,
+    so the panel shows "EV Charging / Design Awards" (`.awards-mark`) in
+    Bricolage Grotesque 800, deeper teal #00A27A: owner's "option B". It is a
+    free look-alike of the awards site's font ABC Whyte Inktrap, which is a
+    paid Dinamo font licensed to that site, so don't copy it here unless the
+    owner confirms the licence covers this site; photo = first-prize night rendering
     "More with Less" by James Silvester from that site). The bottom-right
     spot is intentionally empty until the owner supplies a tenth box), a "Talk to our team" band, and a footer
     (copyright line plus Privacy Policy and Terms & Conditions links to
