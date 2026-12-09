@@ -34,8 +34,8 @@ and how the owner wants to work, so any new chat can continue the work.
 - **Plain HTML and CSS. No build step, no framework, no npm.** The page you
   edit is the page that goes live.
 - Files (kept at the top level of the repo):
-  - `index.html` – the one page: a carbon-texture header with the EA logo
-    and intro, a two-column grid of program cards (photo, logo plate,
+  - `index.html` – the one page: a carbon-texture two-column header (logo |
+    intro), a two-column grid of program cards (photo, logo plate,
     headline, blurb, "Learn more"; owner's order: Expo, Clean Fleet Awards,
     News, Webinars, Content, EV Fleets Pro, kWh Summit, EVIT), a "Talk to our team" band, and a footer
     (copyright line plus Privacy Policy and Terms & Conditions links to
@@ -49,16 +49,22 @@ and how the owner wants to work, so any new chat can continue the work.
     `assets/logos/electric-autonomy-trimmed.svg` (same logo with the empty
     space above/below the lettering cut off) so the bar's padding is exact;
     the owner asked for half the original spacing (16px/22px desktop,
-    13px/16px phones). The header logo uses the same trimmed file; the gap
-    between it and the intro text matches the gap between the boxes (32px
-    desktop, 24px phones), as the owner asked.
-  - Header intro (owner chose "option B"; option C with a gold rule was
-    tried and dropped): the first sentence is a deck on its own line
-    (`p.deck`, Space Grotesk 600, 28px desktop / 22px phones, white), then
-    the rest in a smaller grey paragraph (`p.deck-rest`), then a repeat of
-    the gold "Talk to our team" button (`.header-button`, same link as the
-    one lower down), added at the owner's request. "decision&#8209;makers" uses a non-breaking hyphen so it
-    never splits across lines.
+    13px/16px phones). The header logo uses the same trimmed file.
+  - Header (2026-12-09): two-column "split" hero from the owner's Claude
+    Design canvas "Electric Autonomy hero options"
+    (https://claude.ai/artifact/TXTGDNA9yEnZxgnQLQmSxY, "Option A - Split"),
+    but with the owner's carbon photo instead of the design's drawn carbon
+    pattern (the design's faint diagonal "slash" overlays were left out
+    because the photo has its own). Left: the EA logo (`#main-logo`, which the
+    scrolling logo bar watches); middle: a 2px gold vertical line
+    (`.hero-divider`); right (`.hero-copy`): the deck (`p.deck`, Space
+    Grotesk 600, 30px desktop / 22px phones, white), the grey paragraph
+    (`p.deck-rest`, 17px) and the gold "Talk to our team" button
+    (`.header-button`). 540px tall on desktop with a left-to-right darkening
+    over the photo. Below 900px wide the columns stack and the gold line
+    becomes a short horizontal line. "decision&#8209;makers" uses a
+    non-breaking hyphen so it never splits across lines. (Earlier centred
+    layouts, "option B" deck and "option C" with a gold rule, were replaced.)
   - `assets/logos/ev-charging-expo.svg` was trimmed (viewBox cut to the
     artwork, owner's request), and its panel now uses the same settings as
     the Clean Fleet Awards panel (plain `.logo-plate`: 24px sides, 64px-tall
