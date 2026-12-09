@@ -60,7 +60,9 @@ and how the owner wants to work, so any new chat can continue the work.
     (`.hero-divider`); right (`.hero-copy`): the deck (`p.deck`, Space
     Grotesk 600, 30px desktop / 22px phones, white), the grey paragraph
     (`p.deck-rest`, 17px) and the gold "Talk to our team" button
-    (`.header-button`). 540px tall on desktop with a left-to-right darkening
+    (`.header-button`). On desktop the space above the text and below the
+    button is 25% less than in the design (~65px at 1440px, owner's request;
+    header ~497px tall), with a left-to-right darkening
     over the photo. Below 900px wide the columns stack and the gold line
     becomes a short horizontal line. "decision&#8209;makers" uses a
     non-breaking hyphen so it never splits across lines. (Earlier centred
