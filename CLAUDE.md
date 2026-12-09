@@ -44,8 +44,10 @@ and how the owner wants to work, so any new chat can continue the work.
     Bricolage Grotesque 800, deeper teal #00A27A: owner's "option B". It is a
     free look-alike of the awards site's font ABC Whyte Inktrap, which is a
     paid Dinamo font licensed to that site, so don't copy it here unless the
-    owner confirms the licence covers this site; photo = first-prize night rendering
-    "More with Less" by James Silvester from that site). The bottom-right
+    owner confirms the licence covers this site; photo = third-prize design "Plug and
+    Play" by Pavel Babiienko from that site, cropped toward the bottom
+    (`.p80`) to show the cars and ground; the owner found the earlier night
+    rendering striking but unclear). The bottom-right
     spot is intentionally empty until the owner supplies a tenth box), a "Talk to our team" band, and a footer
     (copyright line plus Privacy Policy and Terms & Conditions links to
     electricautonomy.ca, as the owner asked). The footer year updates
