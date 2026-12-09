@@ -340,3 +340,20 @@ html { scroll-behavior: smooth; }
   .cta h2 { font-size: 28px; }
   .cta p { font-size: 16px; }
 }
+
+/* Design Awards logo panel: owner's choice (option B), the awards site's
+   ink-trap headline style in a free look-alike font, deeper teal */
+.awards-mark {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-family: "Bricolage Grotesque", "Space Grotesk", sans-serif;
+  font-weight: 800;
+  font-size: 34px;
+  line-height: .95;
+  letter-spacing: -0.02em;
+  color: #00A27A;
+  white-space: nowrap;
+}
+@media (max-width: 760px) { .awards-mark { font-size: 29px; } }
+@media (max-width: 360px) { .awards-mark { font-size: 24px; } }
