@@ -121,6 +121,7 @@ html { scroll-behavior: smooth; }
 .card-photo.top { object-position: center top; }
 .card-photo.p30 { object-position: center 30%; }
 .card-photo.p55 { object-position: center 55%; }
+.card-photo.p80 { object-position: center 80%; } /* Design Awards: less sky, more cars and ground */
 .card-shade {
   position: absolute;
   inset: 0;
