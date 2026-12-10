@@ -37,7 +37,7 @@ and how the owner wants to work, so any new chat can continue the work.
   - `index.html` – the one page: a carbon-texture two-column header (logo |
     intro), a two-column grid of program cards (photo, logo plate,
     headline, blurb, "Learn more"; owner's order: Expo, Clean Fleet Awards,
-    News, Webinars, Content, EV Fleets Pro, kWh Summit, EVIT, then a ninth
+    kWh Summit, News, Webinars, Content, EV Fleets Pro, EVIT, then a ninth
     box in the bottom-left for the EV charging station Design Awards
     (https://evcharging.electricautonomy.ca/; the competition has no logo,
     so the panel shows "EV Charging / Design Awards" (`.awards-mark`) in
