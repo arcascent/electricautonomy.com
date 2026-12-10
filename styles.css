@@ -342,8 +342,8 @@ html { scroll-behavior: smooth; }
   .cta p { font-size: 16px; }
 }
 
-/* Design Awards logo panel: owner's choice (option B), the awards site's
-   ink-trap headline style in a free look-alike font, deeper teal */
+/* Design Awards logo panel: the awards site's ink-trap headline style in a
+   free look-alike font, bright teal on a black panel (owner's choice) */
 .awards-mark {
   display: flex;
   flex-direction: column;
@@ -353,8 +353,9 @@ html { scroll-behavior: smooth; }
   font-size: 34px;
   line-height: .95;
   letter-spacing: -0.02em;
-  color: #00A27A;
+  color: #1FE2A3; /* the awards site's own teal, which reads well on black */
   white-space: nowrap;
 }
+.logo-plate.awards-plate { background: #0B0B0C; border-color: #2A2C30; }
 @media (max-width: 760px) { .awards-mark { font-size: 29px; } }
 @media (max-width: 360px) { .awards-mark { font-size: 24px; } }

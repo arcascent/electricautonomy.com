@@ -41,7 +41,8 @@ and how the owner wants to work, so any new chat can continue the work.
     box in the bottom-left for the EV charging station Design Awards
     (https://evcharging.electricautonomy.ca/; the competition has no logo,
     so the panel shows "EV Charging / Design Awards" (`.awards-mark`) in
-    Bricolage Grotesque 800, deeper teal #00A27A: owner's "option B". It is a
+    Bricolage Grotesque 800, the awards site's bright teal #1FE2A3 on a
+    black panel (`.awards-plate`, the only black logo panel; owner's choice). It is a
     free look-alike of the awards site's font ABC Whyte Inktrap, which is a
     paid Dinamo font licensed to that site, so don't copy it here unless the
     owner confirms the licence covers this site; photo = third-prize design "Plug and
